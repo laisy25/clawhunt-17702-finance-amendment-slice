@@ -1,0 +1,25 @@
+test_close_blocks_unrecognized_revenue_and_blocks_later_recognition (test_public.FinancePublicTests.test_close_blocks_unrecognized_revenue_and_blocks_later_recognition) ... ok
+test_create_contract_builds_equal_schedule_and_initial_entry (test_public.FinancePublicTests.test_create_contract_builds_equal_schedule_and_initial_entry) ... ok
+test_global_report_is_consistent (test_public.FinancePublicTests.test_global_report_is_consistent) ... ok
+test_recognition_is_sequential_and_idempotent (test_public.FinancePublicTests.test_recognition_is_sequential_and_idempotent) ... ok
+test_recognition_updates_schedule_and_ledger (test_public.FinancePublicTests.test_recognition_updates_schedule_and_ledger) ... ok
+test_rounding_remainder_goes_to_last_period (test_public.FinancePublicTests.test_rounding_remainder_goes_to_last_period) ... ok
+test_amendment_after_period_close_and_close_again (test_amendments.AmendmentTests.test_amendment_after_period_close_and_close_again) ... ok
+test_amendment_is_idempotent_and_conflicting_reuse_is_rejected (test_amendments.AmendmentTests.test_amendment_is_idempotent_and_conflicting_reuse_is_rejected) ... ok
+test_closed_period_cannot_be_changed_by_an_amendment (test_amendments.AmendmentTests.test_closed_period_cannot_be_changed_by_an_amendment) ... ok
+test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched) ... ok
+test_invalid_amendment_inputs_are_rejected (test_amendments.AmendmentTests.test_invalid_amendment_inputs_are_rejected) ... ok
+test_new_price_below_recognized_before_effective_is_rejected (test_amendments.AmendmentTests.test_new_price_below_recognized_before_effective_is_rejected) ... ok
+test_price_increase_effective_next_period (test_amendments.AmendmentTests.test_price_increase_effective_next_period) ... ok
+test_price_reduction_posts_negative_catch_up_in_open_period (test_amendments.AmendmentTests.test_price_reduction_posts_negative_catch_up_in_open_period) ... ok
+test_rounding_remainder_is_put_in_the_last_remaining_period (test_amendments.AmendmentTests.test_rounding_remainder_is_put_in_the_last_remaining_period) ... ok
+test_shortening_the_term_removes_stale_schedule_rows (test_amendments.AmendmentTests.test_shortening_the_term_removes_stale_schedule_rows) ... ok
+test_term_extension_reallocates_the_remaining_amount (test_amendments.AmendmentTests.test_term_extension_reallocates_the_remaining_amount) ... ok
+test_two_sequential_amendments_rebuild_the_schedule (test_amendments.AmendmentTests.test_two_sequential_amendments_rebuild_the_schedule) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.262s
+
+OK
+NET_INTERFACES ['lo']
+VERIFIER_RESULT tests=18 failures=0 errors=0 skipped=0

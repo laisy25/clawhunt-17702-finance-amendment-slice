@@ -1,0 +1,314 @@
+{
+  "environment": {
+    "python": "3.14.0",
+    "command": "python -m unittest discover (public + hidden), PYTHONPATH=workspace"
+  },
+  "baseline": {
+    "ok": true,
+    "public": {
+      "exit_code": 0,
+      "ok": true,
+      "failed_tests": [],
+      "summary": "OK"
+    },
+    "hidden": {
+      "exit_code": 0,
+      "ok": true,
+      "failed_tests": [],
+      "summary": "OK"
+    }
+  },
+  "mutants_total": 12,
+  "mutants_killed": 12,
+  "mutants": [
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched)",
+          "FAIL: test_price_reduction_posts_negative_catch_up_in_open_period (test_amendments.AmendmentTests.test_price_reduction_posts_negative_catch_up_in_open_period)",
+          "FAIL: test_rounding_remainder_is_put_in_the_last_remaining_period (test_amendments.AmendmentTests.test_rounding_remainder_is_put_in_the_last_remaining_period)"
+        ],
+        "summary": "FAILED (failures=3)"
+      },
+      "name": "effective_period_in_recognized_before",
+      "file": "finance/contracts.py",
+      "operator": "comparison boundary changed from < to <=",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_invalid_amendment_inputs_are_rejected (test_amendments.AmendmentTests.test_invalid_amendment_inputs_are_rejected)"
+        ],
+        "summary": "FAILED (failures=1)"
+      },
+      "name": "recognized_through_guard_disabled",
+      "file": "finance/contracts.py",
+      "operator": "guard disabled",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_closed_period_cannot_be_changed_by_an_amendment (test_amendments.AmendmentTests.test_closed_period_cannot_be_changed_by_an_amendment)"
+        ],
+        "summary": "FAILED (failures=1)"
+      },
+      "name": "closed_period_change_allowed",
+      "file": "finance/contracts.py",
+      "operator": "closed-period guard disabled",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched)",
+          "FAIL: test_price_reduction_posts_negative_catch_up_in_open_period (test_amendments.AmendmentTests.test_price_reduction_posts_negative_catch_up_in_open_period)",
+          "FAIL: test_rounding_remainder_is_put_in_the_last_remaining_period (test_amendments.AmendmentTests.test_rounding_remainder_is_put_in_the_last_remaining_period)"
+        ],
+        "summary": "FAILED (failures=3)"
+      },
+      "name": "catch_up_entry_skipped",
+      "file": "finance/contracts.py",
+      "operator": "ledger posting removed",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched)"
+        ],
+        "summary": "FAILED (failures=1)"
+      },
+      "name": "catch_up_sign_reversed",
+      "file": "finance/contracts.py",
+      "operator": "debit/credit sides swapped",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_amendment_after_period_close_and_close_again (test_amendments.AmendmentTests.test_amendment_after_period_close_and_close_again)",
+          "FAIL: test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched)",
+          "FAIL: test_price_increase_effective_next_period (test_amendments.AmendmentTests.test_price_increase_effective_next_period)",
+          "FAIL: test_price_reduction_posts_negative_catch_up_in_open_period (test_amendments.AmendmentTests.test_price_reduction_posts_negative_catch_up_in_open_period)",
+          "FAIL: test_shortening_the_term_removes_stale_schedule_rows (test_amendments.AmendmentTests.test_shortening_the_term_removes_stale_schedule_rows)",
+          "FAIL: test_two_sequential_amendments_rebuild_the_schedule (test_amendments.AmendmentTests.test_two_sequential_amendments_rebuild_the_schedule)"
+        ],
+        "summary": "FAILED (failures=6)"
+      },
+      "name": "value_adjustment_skipped",
+      "file": "finance/contracts.py",
+      "operator": "ledger posting removed",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched)",
+          "FAIL: test_price_reduction_posts_negative_catch_up_in_open_period (test_amendments.AmendmentTests.test_price_reduction_posts_negative_catch_up_in_open_period)",
+          "FAIL: test_rounding_remainder_is_put_in_the_last_remaining_period (test_amendments.AmendmentTests.test_rounding_remainder_is_put_in_the_last_remaining_period)"
+        ],
+        "summary": "FAILED (failures=3)"
+      },
+      "name": "recognized_amount_not_restated",
+      "file": "finance/contracts.py",
+      "operator": "recognized_cents assignment changed",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "ERROR: test_amendment_is_idempotent_and_conflicting_reuse_is_rejected (test_amendments.AmendmentTests.test_amendment_is_idempotent_and_conflicting_reuse_is_rejected)"
+        ],
+        "summary": "FAILED (errors=1)"
+      },
+      "name": "idempotency_lookup_disabled",
+      "file": "finance/contracts.py",
+      "operator": "early return disabled",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_amendment_is_idempotent_and_conflicting_reuse_is_rejected (test_amendments.AmendmentTests.test_amendment_is_idempotent_and_conflicting_reuse_is_rejected)"
+        ],
+        "summary": "FAILED (failures=1)"
+      },
+      "name": "idempotency_conflict_disabled",
+      "file": "finance/contracts.py",
+      "operator": "conflict guard disabled",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_shortening_the_term_removes_stale_schedule_rows (test_amendments.AmendmentTests.test_shortening_the_term_removes_stale_schedule_rows)"
+        ],
+        "summary": "FAILED (failures=1)"
+      },
+      "name": "stale_future_rows_not_deleted",
+      "file": "finance/contracts.py",
+      "operator": "delete statement removed",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 0,
+        "ok": true,
+        "failed_tests": [],
+        "summary": "OK"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_invalid_amendment_inputs_are_rejected (test_amendments.AmendmentTests.test_invalid_amendment_inputs_are_rejected)"
+        ],
+        "summary": "FAILED (failures=1)"
+      },
+      "name": "effective_before_start_allowed",
+      "file": "finance/contracts.py",
+      "operator": "validation guard disabled",
+      "killed": true
+    },
+    {
+      "ok": false,
+      "public": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_rounding_remainder_goes_to_last_period (test_public.FinancePublicTests.test_rounding_remainder_goes_to_last_period)"
+        ],
+        "summary": "FAILED (failures=1)"
+      },
+      "hidden": {
+        "exit_code": 1,
+        "ok": false,
+        "failed_tests": [
+          "FAIL: test_rounding_remainder_is_put_in_the_last_remaining_period (test_amendments.AmendmentTests.test_rounding_remainder_is_put_in_the_last_remaining_period)",
+          "FAIL: test_two_sequential_amendments_rebuild_the_schedule (test_amendments.AmendmentTests.test_two_sequential_amendments_rebuild_the_schedule)"
+        ],
+        "summary": "FAILED (failures=2)"
+      },
+      "name": "remainder_dropped_in_allocation",
+      "file": "finance/money.py",
+      "operator": "remainder removed",
+      "killed": true
+    }
+  ],
+  "empty_submission": {
+    "ok": false,
+    "public": {
+      "exit_code": 1,
+      "ok": false,
+      "failed_tests": [
+        "ERROR: test_public (unittest.loader._FailedTest.test_public)"
+      ],
+      "summary": "FAILED (errors=1)"
+    },
+    "hidden": {
+      "exit_code": 1,
+      "ok": false,
+      "failed_tests": [
+        "ERROR: test_amendments (unittest.loader._FailedTest.test_amendments)"
+      ],
+      "summary": "FAILED (errors=1)"
+    },
+    "name": "empty_submission",
+    "file": "finance/contracts.py",
+    "operator": "whole amendment implementation removed",
+    "killed": true
+  }
+}

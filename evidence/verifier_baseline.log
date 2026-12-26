@@ -1,0 +1,150 @@
+test_close_blocks_unrecognized_revenue_and_blocks_later_recognition (test_public.FinancePublicTests.test_close_blocks_unrecognized_revenue_and_blocks_later_recognition) ... ok
+test_create_contract_builds_equal_schedule_and_initial_entry (test_public.FinancePublicTests.test_create_contract_builds_equal_schedule_and_initial_entry) ... ok
+test_global_report_is_consistent (test_public.FinancePublicTests.test_global_report_is_consistent) ... ok
+test_recognition_is_sequential_and_idempotent (test_public.FinancePublicTests.test_recognition_is_sequential_and_idempotent) ... ok
+test_recognition_updates_schedule_and_ledger (test_public.FinancePublicTests.test_recognition_updates_schedule_and_ledger) ... ok
+test_rounding_remainder_goes_to_last_period (test_public.FinancePublicTests.test_rounding_remainder_goes_to_last_period) ... ok
+test_amendment_after_period_close_and_close_again (test_amendments.AmendmentTests.test_amendment_after_period_close_and_close_again) ... ERROR
+test_amendment_is_idempotent_and_conflicting_reuse_is_rejected (test_amendments.AmendmentTests.test_amendment_is_idempotent_and_conflicting_reuse_is_rejected) ... ERROR
+test_closed_period_cannot_be_changed_by_an_amendment (test_amendments.AmendmentTests.test_closed_period_cannot_be_changed_by_an_amendment) ... ERROR
+test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched) ... ERROR
+test_invalid_amendment_inputs_are_rejected (test_amendments.AmendmentTests.test_invalid_amendment_inputs_are_rejected) ... ERROR
+test_new_price_below_recognized_before_effective_is_rejected (test_amendments.AmendmentTests.test_new_price_below_recognized_before_effective_is_rejected) ... ERROR
+test_price_increase_effective_next_period (test_amendments.AmendmentTests.test_price_increase_effective_next_period) ... ERROR
+test_price_reduction_posts_negative_catch_up_in_open_period (test_amendments.AmendmentTests.test_price_reduction_posts_negative_catch_up_in_open_period) ... ERROR
+test_rounding_remainder_is_put_in_the_last_remaining_period (test_amendments.AmendmentTests.test_rounding_remainder_is_put_in_the_last_remaining_period) ... ERROR
+test_shortening_the_term_removes_stale_schedule_rows (test_amendments.AmendmentTests.test_shortening_the_term_removes_stale_schedule_rows) ... ERROR
+test_term_extension_reallocates_the_remaining_amount (test_amendments.AmendmentTests.test_term_extension_reallocates_the_remaining_amount) ... ERROR
+test_two_sequential_amendments_rebuild_the_schedule (test_amendments.AmendmentTests.test_two_sequential_amendments_rebuild_the_schedule) ... ERROR
+
+======================================================================
+ERROR: test_amendment_after_period_close_and_close_again (test_amendments.AmendmentTests.test_amendment_after_period_close_and_close_again)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 288, in test_amendment_after_period_close_and_close_again
+    contracts.amend_contract(
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_amendment_is_idempotent_and_conflicting_reuse_is_rejected (test_amendments.AmendmentTests.test_amendment_is_idempotent_and_conflicting_reuse_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 170, in test_amendment_is_idempotent_and_conflicting_reuse_is_rejected
+    first = contracts.amend_contract(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_closed_period_cannot_be_changed_by_an_amendment (test_amendments.AmendmentTests.test_closed_period_cannot_be_changed_by_an_amendment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 126, in test_closed_period_cannot_be_changed_by_an_amendment
+    contracts.amend_contract(
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_closed_period_outside_the_effective_window_is_untouched (test_amendments.AmendmentTests.test_closed_period_outside_the_effective_window_is_untouched)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 139, in test_closed_period_outside_the_effective_window_is_untouched
+    amendment = contracts.amend_contract(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_invalid_amendment_inputs_are_rejected (test_amendments.AmendmentTests.test_invalid_amendment_inputs_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 263, in test_invalid_amendment_inputs_are_rejected
+    contracts.amend_contract(
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_new_price_below_recognized_before_effective_is_rejected (test_amendments.AmendmentTests.test_new_price_below_recognized_before_effective_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 115, in test_new_price_below_recognized_before_effective_is_rejected
+    contracts.amend_contract(
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_price_increase_effective_next_period (test_amendments.AmendmentTests.test_price_increase_effective_next_period)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 44, in test_price_increase_effective_next_period
+    amendment = contracts.amend_contract(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_price_reduction_posts_negative_catch_up_in_open_period (test_amendments.AmendmentTests.test_price_reduction_posts_negative_catch_up_in_open_period)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 92, in test_price_reduction_posts_negative_catch_up_in_open_period
+    amendment = contracts.amend_contract(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_rounding_remainder_is_put_in_the_last_remaining_period (test_amendments.AmendmentTests.test_rounding_remainder_is_put_in_the_last_remaining_period)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 239, in test_rounding_remainder_is_put_in_the_last_remaining_period
+    amendment = contracts.amend_contract(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_shortening_the_term_removes_stale_schedule_rows (test_amendments.AmendmentTests.test_shortening_the_term_removes_stale_schedule_rows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 153, in test_shortening_the_term_removes_stale_schedule_rows
+    contracts.amend_contract(
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_term_extension_reallocates_the_remaining_amount (test_amendments.AmendmentTests.test_term_extension_reallocates_the_remaining_amount)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 69, in test_term_extension_reallocates_the_remaining_amount
+    contracts.amend_contract(
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+======================================================================
+ERROR: test_two_sequential_amendments_rebuild_the_schedule (test_amendments.AmendmentTests.test_two_sequential_amendments_rebuild_the_schedule)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tests/hidden/test_amendments.py", line 211, in test_two_sequential_amendments_rebuild_the_schedule
+    contracts.amend_contract(
+  File "/app/finance/contracts.py", line 167, in amend_contract
+    raise NotImplementedError("contract amendments are not implemented")
+NotImplementedError: contract amendments are not implemented
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.799s
+
+FAILED (errors=12)
+NET_INTERFACES ['lo']
+VERIFIER_RESULT tests=18 failures=0 errors=12 skipped=0

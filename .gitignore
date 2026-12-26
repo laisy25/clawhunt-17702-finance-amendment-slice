@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.tmp*/
+evidence/harbor-*/
+jobs/
+*.db
+*.db-shm
+*.db-wal
